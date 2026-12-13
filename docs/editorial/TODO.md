@@ -78,8 +78,8 @@
 - [ ] **Q15｜12-17｜出门访问家里的电脑，Tailscale 怎么组网**
   - 状态：待核对。主搜索说法：Tailscale 异地组网 入门。
   - 切口：两台设备连接、访问指定服务、权限与移除设备；记录直连或中转的实际观察。
-- [ ] **Q16｜12-18｜用 restic 给文件做快照，并恢复一次**
-  - 状态：待核对。主搜索说法：restic 备份 恢复。
+- [x] **Q16｜12-18｜用 restic 给文件做快照，并恢复一次**
+  - 状态：已上线。2026-12-13 因当日 Q14 已提前发布，按技术题补位完成中英双语《restic 备份恢复：把误删文件从旧快照里找回来》，补充 rclone crypt 中英文回链。使用 restic 0.20.0 在 macOS 上实测两轮快照、误删恢复、单文件恢复、全数据检查与清理预演；旧快照恢复的 4 个文件 SHA-256 全部一致，最新快照保留删除后的 3 个文件。`pnpm check`、`pnpm build`、桌面/手机预览及 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/restic-backup-restore)、英文版和封面于北京时间 10:04 验证，内容提交 `710571e`，Worker 版本 `de122bda-f935-4444-b07b-e606da6e0c12`，6 个 URL 已提交 IndexNow。主搜索说法：restic 备份恢复、restic 恢复单个文件；来源与实测范围见 SOURCES.md 的 Q16 记录。
   - 切口：初始化、备份、快照、恢复到新目录和保留策略；删除备份的命令单独说明，不在真实目录试验。
 - [x] **Q17｜12-19｜网站挂了才发现？用 Uptime Kuma 做监控**
   - 状态：已上线。2026-12-09 按 SELECTION.md 新排期完成《Uptime Kuma 网站监控：状态页搭好，故障和恢复都发通知》（中英双语），补充 Open WebUI 双语回链。Uptime Kuma 2.5.13 本地 HTTP 200→503→200 与 Webhook 故障/恢复投递实测通过；封面、两张真实截图、桌面/手机预览、`pnpm check`、`pnpm build` 及 GitHub hosted CI（11 项单元测试、13 项 e2e）通过。[正式文章](https://www.oiov.dev/blog/uptime-kuma-status-page)及三张图片于北京时间 11:19 验证，内容提交 `035bf66`，Worker `b835a537-1551-4fb3-a429-f27ff026cf1c`；7 个 URL 已提交 IndexNow。主搜索说法：Uptime Kuma 部署、网站监控 状态页 故障通知。来源与实测范围见 SOURCES.md 的 Q17 记录。
@@ -179,5 +179,6 @@
 | 2026-12-09 | P03：CCMax AI 小铺代理交付手册 | https://www.oiov.dev/blog/ccmax-agent-guide | `5e8aae2` | 已上线，21:57–22:00（北京时间）验证；Worker `d844d6b1-ba81-4b0d-959f-73a00d1180d3`，4 个 URL 已提交 IndexNow |
 | 2026-12-10 | Q36：Azure 学生账户领取、余额查询与续期（中英双语 + GitHub 学生包回链） | https://www.oiov.dev/blog/azure-for-students-credit | `5b6b7f7` | 已上线，10:15（北京时间）验证；Worker `156f92d2-125d-4c0b-945d-4af52819356d`，5 个 URL 已提交 IndexNow |
 | 2026-12-12 | Q04：免费商用中文字体、真实样张与网页接入（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/free-commercial-chinese-fonts | `4c90fc9` | 已上线，09:54（北京时间）验证；Worker `d9a87338-3db4-4cc9-97e0-270516e5ab20`，5 个 URL 已提交 IndexNow |
+| 2026-12-13 | Q16：restic 快照备份、误删与单文件恢复（中英双语 + rclone crypt 回链） | https://www.oiov.dev/blog/restic-backup-restore | `710571e` | 已上线，10:04（北京时间）验证；Worker `de122bda-f935-4444-b07b-e606da6e0c12`，6 个 URL 已提交 IndexNow |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
