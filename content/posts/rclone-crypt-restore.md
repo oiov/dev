@@ -4,6 +4,7 @@
   "slug": "rclone-crypt-restore",
   "description": "用免费的 rclone crypt 在本机加密文件，再用一份新配置把它们恢复出来。把加密口令、salt、配置备份和 copy 的覆盖行为一起弄清，再接自己的网盘。",
   "publishedAt": "2026-12-06T02:21:21.000Z",
+  "updatedAt": "2026-12-13T01:37:00.000Z",
   "categories": ["工具分享"],
   "cover": "/article/rclone-crypt-restore/images/cover.webp"
 }
@@ -169,6 +170,6 @@ rclone --config ./rclone.conf copy ./source cloudvault:demo --progress
 
 还有一个容易混淆的地方：[`copy`](https://rclone.org/commands/rclone_copy/) 不会因为源文件消失，就删除目标里的对应文件。我把测试源目录中的一个文件移走，再执行 `copy`，加密入口里仍能列出它。
 
-但同路径文件改了，再复制时仍可能更新目标；`copy` 本身不会替你保留每次修改前的历史。`sync` 则会让目标与源一致，并可能删除目标多出的文件。需要防误改、保留历史时，再配合存储端版本功能，或使用带快照的备份工具。
+但同路径文件改了，再复制时仍可能更新目标；`copy` 本身不会替你保留每次修改前的历史。`sync` 则会让目标与源一致，并可能删除目标多出的文件。需要防误改、保留历史时，再配合存储端版本功能，或使用带快照的备份工具。后续我用 [restic 做了两次备份，再从旧快照找回误删文件](/blog/restic-backup-restore)，把版本恢复和内容校验一起练了一遍。
 
 先拿两份不重要的文件，把“加密写入 → 重建配置 → 恢复到新目录 → 内容检查”走通。能拿回来，再把正式文件交给它。

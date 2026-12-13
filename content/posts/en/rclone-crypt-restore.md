@@ -4,7 +4,7 @@
   "slug": "rclone-crypt-restore",
   "description": "Learn how to encrypt files and filenames locally with rclone crypt, then prove you can recover every byte from scratch using a brand-new config file, password, and salt.",
   "publishedAt": "2026-12-07T02:24:00.000Z",
-  "updatedAt": "2026-12-07T02:24:00.000Z",
+  "updatedAt": "2026-12-13T01:37:00.000Z",
   "categories": ["Developer Tools", "Self-Hosting"],
   "cover": "/article/rclone-crypt-restore/images/cover.webp",
   "faq": [
@@ -113,5 +113,7 @@ rclone --config ./rclone.conf copy ./source cloudvault:demo --progress
 ```
 
 Remember: `rclone.conf` only obfuscates passwords reversibly unless you enable [rclone config encryption](https://rclone.org/docs/#configuration-encryption), and `rclone copy` does not retain historical versions of overwritten files — pair it with bucket versioning for ransomware protection.
+
+For version history, the follow-up [restic backup and restore exercise](/en/blog/restic-backup-restore) makes two snapshots, recovers a deleted note from the older one, and verifies the original file hashes.
 
 Need to back up self-hosted Docker volumes like Open WebUI's `./data`? Combine this workflow with [Deploy Open WebUI with Docker Compose](/en/blog/deploy-openwebui).
