@@ -17,7 +17,7 @@
 | --- | --- | --- |
 | Q01 Obsidian 同步 | [LINUX DO：iCloud 同步方案](https://linux.do/t/topic/240480)；[a-Shell + Git 同步](https://linux.do/t/topic/820244) | 前者读过正文，后者为搜索线索。iCloud 跨平台行为、插件和官方建议重新验证。 |
 | Q02 PDF 工具箱 | [吾爱：Stirling-PDF 分享](https://www.52pojie.cn/thread-2134780-1-1.html)；[纸序 PDF](https://www.52pojie.cn/thread-2131857-1-1.html) | Stirling 帖读过正文和部分回复，纸序为搜索线索。只采用官方原版/开源工具；桌面、在线、自托管的收费边界待核对。 |
-| Q03 文件互传 | [V2EX：LocalSend 多端互传](https://www.v2ex.com/t/912230)；[LocalSend CLI 容器](https://www.v2ex.com/t/1233929) | 搜索线索。优先写官方 GUI 入门，CLI 容器另作深入素材。 |
+| Q03 文件互传 | [V2EX：LocalSend 多端互传](https://www.v2ex.com/t/912230)；[LocalSend CLI 容器](https://www.v2ex.com/t/1233929) | 2026-12-14 已读多端互传帖首帖与全部 8 条回复，采用安装入口、网络发现和网页版兼容性问题；官方依据及 CLI 实测见 Q03 发布记录。CLI 容器帖尚未读取。 |
 | Q04 字体 | [吾爱：设计师自制字体管理工具](https://www.52pojie.cn/thread-2132488-1-1.html)；[免费商用字体提问](https://www.52pojie.cn/thread-1025871-1-1.html) | 前者读过正文，后者为搜索线索。保留预览/管理需求；软件未审查，字体授权不能以帖主说法代替原始许可。 |
 | Q05 密码迁移 | [V2EX：LastPass 迁移问题](https://www.v2ex.com/t/714337)；[1Password 批量迁移问题](https://www.v2ex.com/t/731175) | 搜索线索，帖子较老；只取导出格式、迁移校验问题，菜单和支持格式查当前官方文档。 |
 | Q06 内网服务 | [NodeSeek：Cloudflare Tunnel 脚本](https://www.nodeseek.com/post-150864-1) | 读过正文和部分回复。用户提出 Windows、使用场景、面板操作问题。写作优先官方客户端与控制台，不默认运行社区脚本。 |
@@ -403,6 +403,26 @@ site:sspai.com/post 产品名 入门 / 工作流
 - 上线验证：2026-12-13 10:04（Asia/Shanghai），[中文正式文章](https://www.oiov.dev/blog/restic-backup-restore)、[英文正式文章](https://www.oiov.dev/en/blog/restic-backup-restore)及中英文 rclone 回链 HTTP 200；标题、正文（中文 DOM 正文 3,881 字符）、canonical、双向 hreflang 和两条 FAQ 正确，两个 SSR 页面各有一份 BlogPosting / FAQPage / BreadcrumbList。中英文列表、tools/site 分类、sitemap、双语 RSS、llms.txt 都包含新文；生产封面 HTTP 200、image/webp，1536×1024，与本地 SHA-256 一致。
 - 发布：内容提交 `710571eda62e161982211b740b9d11fd61fb7263` 已推送 `origin/main`，`pnpm run deploy` 部署 Worker `oiov-blog`，版本 `de122bda-f935-4444-b07b-e606da6e0c12`。GitHub 提示原仓库地址已迁移至 `oiov/dev`，origin 推送正常，CI 使用实际仓库路径查询；没有修改 remote 或启动本地 runner。上线记录另作文档提交推送，无需再次部署；原有技能改动保持在工作区。
 - IndexNow：提交新中英文文章、两篇 rclone crypt 更新及 tools/site 分类共 6 个 URL，返回 `submitted`；正式根路径 key 文件 HTTP 200 且内容匹配。提交不代表 Google 已收录。T+14（2026-12-27）抽查索引与 canonical，T+28（2027-01-10）复盘 GSC 展示、CTR 和排名，未创建额外定时任务。
+
+### Q03｜LocalSend 文件互传，手机和电脑直接发
+
+- 核对日期：2026-12-14（Asia/Shanghai）。当日此前无新文，按 SELECTION.md 的 12-14「免费工具」排期选择 Q03。面向想在手机与电脑之间挪原片、文档和文字的读者，免费收益为免账号、免云端中转的局域网传输；新增价值是浏览器接收的实际结果、设备发现排查顺序，以及当前官方 CLI 的文件完整性与目录行为测试。站内无 LocalSend 同题专文；新文连接 FFmpeg、本地 PDF 和 restic，并在 `share-tools` 补回链、更新 `updatedAt`。同步英文版，共用封面与真实截图。
+- 主搜索说法：LocalSend 文件互传、LocalSend 搜不到设备。OpenSEO 复用项目 `6aa9e1dd-51aa-4bcf-a1f5-533f16f0a8c7`，查询 GSC 2026-11-14 至 2026-12-11 的排名 5–20、至少 10 展示查询，返回美区 Apple ID 与 rclone 主题；query contains `localsend` 返回 0 行，suggested keywords 未给出该主题。增量研究采用美国 2840、英文，一次种子查询 `localsend`：该词月搜索量估计 33,100、KD 36、navigational；`how to use localsend` 为 170、KD 18，`localsend not finding device` 为 30、KD 0。结果中的其他不相关词未采用。这些是美国英文工具估计，中文搜索量未取得，也不作为本站流量预测。
+- 社区需求：读取 [V2EX：发现一个不错的多端互传工具 LocalSend](https://www.v2ex.com/t/912230)首帖和全部 8 条回复，采用跨平台文件/文字互传、安装包入口、速度、不同路由器互相发现失败及网页版与客户端兼容性这些问题。帖子含 2023 年至后续年份的内容，具体能力从当前官方资料和测试确认；未采用旧版下载链接和第三方工具推荐作为教程步骤。原来源池中的 CLI 容器帖本次未读取，没有引用其部署方法。
+- 一手资料均读取原文：
+  - [LocalSend 中文官网](https://localsend.org/zh-CN)及[官方下载页](https://localsend.org/zh-CN/download)：五类主要平台、免账号、免费范围与安装入口。下载页当时的 DMG 直链仍为 1.19.0；没有将该直链称为最新版本，正文保留官网下载入口与 Release 列表。
+  - [v1.19.1 Release](https://github.com/localsend/localsend/releases/tag/v1.19.1)：GitHub 认证 API 核对发布时间为 2026-12-12 13:22:09 UTC，读取完整更新说明及资产摘要。匿名 API 曾返回限流 403，改用已有 `gh` 认证读取成功。
+  - 对应 tag 的 [README](https://github.com/localsend/localsend/tree/v1.19.1)、[Apache 2.0 LICENSE](https://github.com/localsend/localsend/blob/v1.19.1/LICENSE)与 [Homebrew cask](https://formulae.brew.sh/cask/localsend)：确认 GUI/CLI 安装命令、默认 TCP/UDP 53317、本地网络权限、AP 隔离、VPN 与手动 IP 排查。正文不把防火墙排错写成关闭全局防护，也不要求公网端口转发。
+  - [LocalSend Protocol v2.2](https://github.com/localsend/protocol)：发现默认多播 `224.0.0.167`，正常客户端传输 HTTPS；反向浏览器下载默认 HTTP，避免将官网泛化的加密宣传套用到链接分享。Release 源码 `app/lib/pages/web_share_page.dart` 与 `cli/src/app/web_link.rs` 确认默认链接分享未启用 TLS，退出后恢复常规服务。
+  - [官方网页版](https://web.localsend.org/zh-CN)实际页面写明让另一台设备也用浏览器打开本站、原生客户端支持将在后续版本加入。与客户端自身提供的局域网分享页分开描述。
+- 实测：官方 `LocalSend-CLI-1.19.1-macos-arm-64.tar.gz` 下载后先与 Release 资产 SHA-256 核对，归档为 `d8f7c6d2c37d0be31b62778f134b90a79ce7390d58c773f44ba0e87dc9295178`。解包仅在仓库外运行，使用独立 XDG 配置目录、临时别名和接收目录；不更新系统已安装的 LocalSend。两个官方 CLI 实例分配不同端口，经设备发现连接并在接收端按 Y 同意：16,777,216 字节随机文件、85 字节中文文本和 0 字节空文件全部收到，逐个 SHA-256 一致；另以 `--text` 发送中文测试网址，接收端显示正确、发送端成功退出。
+- 目录行为：发送目录含 `资料/说明.txt`，CLI 接收端实际保存为接收根目录下的 `说明.txt`，另两个文件也存于同层。Release 的 `cli/src/util.rs` `create_unique` 会取最终文件名，支持该观察。正文只归属 1.19.1 CLI 接收端，不扩展为所有 GUI 或平台行为；建议需要保留目录时先打包。
+- 浏览器验证：CLI 按 W+S 选中 16 MiB 文件后在本机开放临时 HTTP 分享，ego-browser 从真实本地下载页下载文件，SHA-256 为 `d858fa5ddef460d80b4a57f836d2c66acd76c14d45ec699159226e5ec6425e2c`，与原件一致。下载后再次 W+S，CLI 明确显示 `encryption is back on`，随后退出测试实例。本次验证发生在同一台 Apple Silicon Mac，未借此宣称手机测速、跨设备吞吐量、不同路由器穿透、离线断 WAN 或 Windows/iOS/Android GUI 实测成功。
+- 配图：本站 Nbility 脚本使用 `gpt-image-2-5-sunburst`、API quality high，一次提交成功。`cover.webp` 为 1536×1024、91,688 bytes，是手机和电脑直传的概念插画；`browser-share.webp` 为真实本地分享页截图，1000×520、4,328 bytes。原图、16:9 裁切和截图均已实际查看；没有虚构产品界面。仅最终两张 WebP 进入公共目录，凭据、任务响应、测试文件与日志留在仓库外。
+- 验证：`pnpm check`（43 篇中文 + 16 篇英文、Biome、83 locale keys、11 项单元测试、TypeScript）、`pnpm build`、最终内容编译、部署构建和 `git diff --check` 通过；构建保留既有 chunk 体积提示。ego-browser 完成 1440×1000 桌面、390×844 手机预览，目录跳转和正文截图正常；中英文手机 scrollWidth 为 390，表格为 350px，结果表调整为两列以改善文件名阅读。GitHub hosted [CI #49195956892](https://github.com/oiov/dev/actions/runs/49195956892) 的 check/build/e2e 全部成功，11 项单元测试及 13 项 e2e 通过，1 项按现有配置跳过；未启动本地 runner。
+- 上线验证：2026-12-14 10:13（Asia/Shanghai），[中文正式文章](https://www.oiov.dev/blog/localsend-file-transfer)、[英文正式文章](https://www.oiov.dev/en/blog/localsend-file-transfer)、工具分享回链 HTTP 200；正式标题、正文、各自唯一 canonical、双向 hreflang 正确，SSR 各有一份 BlogPosting 与 BreadcrumbList。全部追问已在正文解释，本篇没有额外重复 FAQ。中英文列表、tools 分类、sitemap、双语 RSS 和 llms.txt 均包含新文。两张正式图片 HTTP 200、image/webp，解码尺寸和 SHA-256 均与本地一致；正式英文手机页面无横向溢出。验证报告、截图与日志在 `/tmp/oiov-localsend-research/`。
+- 发布：内容提交 `36371fda21e7c8971e84f165a1dde83a0a9e1ab6` 已推送 `origin/main`；`pnpm run deploy` 部署 Worker `oiov-blog`，版本 `821d7da0-852c-48c8-80ad-9645527d249c`。资源上传由 Wrangler 自动重试一次后成功，没有重复创建部署。GitHub 提示原地址已迁移至 `oiov/dev`，origin 推送正常，未修改 remote。上线记录另作文档提交推送，无需再次部署；原有技能改动保留在工作区。
+- IndexNow：通过现有 OpenSEO 项目提交新中英文文章、`share-tools` 更新及 tools 分类共 4 个 URL，返回 `submitted`；正式根路径 key 文件以带标识的校验请求取得 HTTP 200，内容匹配。提交不代表 Google 已收录。T+14（2026-12-28）抽查索引与 canonical，T+28（2027-01-11）复盘 GSC 展示、CTR 和排名，未创建额外定时任务。
 
 ```text
 任务编号 / 暂定标题：

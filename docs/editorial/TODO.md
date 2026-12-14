@@ -33,8 +33,8 @@
 - [x] **Q02｜12-04｜把 PDF 合并、拆分、压缩做成一个本地工具箱**
   - 状态：已上线。2026-12-08 按 `SELECTION.md` 12-08“免费工具”槽位完成中英双语《合并、拆分、压缩 PDF 不用充会员：Stirling PDF 与本地免费方案》（`/blog/free-local-pdf-tools` & `/en/blog/free-local-pdf-tools`），同步更新 `/blog/share-tools` 内链。核对 Stirling PDF `v3.5.0` Local Only 桌面版与 Docker 自托管免费/credits 边界、PDF Arranger（GPL-3.0）与 PDF24 Creator，并在 macOS Apple Silicon 上实测 Poppler `24.11.0` + Ghostscript `10.04.0`（合并抽页保留文字层、`/ebook` 压降 86.4%、200 DPI 扫描件加 `-dColorImageDownsampleThreshold=1.0` 压降 63.4%）。`pnpm check`、`pnpm build`、桌面/手机预览及正式生产页面验证通过，北京时间 10:06 验证上线，内容提交 `dcf0e0a`，Worker 版本 `ba911d3c-1185-4133-89c8-82b3f11e4b8e`，4 个 URL 已提交 IndexNow；详情见 SOURCES.md 的 Q02 记录。主搜索说法：Stirling PDF 本地安装、PDF 合并拆分压缩免费工具。
   - 切口：官方下载安装入口与示例文件处理；区分本地处理、在线服务和当前版本的功能收费情况，不采用第三方修改版。
-- [ ] **Q03｜12-05｜电脑和手机互传文件，用 LocalSend 少绕一步**
-  - 状态：待核对。主搜索说法：LocalSend 文件互传 搜不到设备。
+- [x] **Q03｜12-05｜电脑和手机互传文件，用 LocalSend 少绕一步**
+  - 状态：已上线。2026-12-14 按优先排期完成中英双语《LocalSend 文件互传，手机和电脑直接发》，补充工具分享回链。核对官方 1.19.1、Apache 2.0 许可、客户端 HTTPS 与链接分享默认 HTTP 的区别、官网网页版兼容提示及设备发现排错；在同一台 Mac 的两个独立官方 CLI 实例间传输 16 MiB 文件、中文文件和空文件，哈希全部一致，另完成文字发送和浏览器下载验证，并记录 CLI 接收目录被摊平的实际表现。封面、真实下载页截图、桌面/手机预览、`pnpm check`、`pnpm build` 与 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/localsend-file-transfer)、英文版及两张图片于北京时间 10:13 验证，内容提交 `36371fd`，Worker 版本 `821d7da0-852c-48c8-80ad-9645527d249c`，4 个 URL 已提交 IndexNow。主搜索说法：LocalSend 文件互传、LocalSend 搜不到设备；来源与验证范围见 SOURCES.md 的 Q03 记录。
   - 切口：同一局域网传文件与文本，补充防火墙、访客网络、设备发现失败的排查。
 - [x] **Q04｜12-06｜免费商用中文字体去哪里找，怎么预览和管理**
   - 状态：已上线。2026-12-12 按优先排期完成中英双语《免费商用中文字体，做网站和封面先收好这三款》。核对思源黑体 2.005R、思源宋体 2.003R、得意黑 v2.0.1 的官方文件与 OFL 1.1，提供真实字体样张及已验证的网页加载示例，补充 `/blog/share-tools` 回链。`pnpm check`、`pnpm build`、桌面/手机预览和 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/free-commercial-chinese-fonts)、英文版及两张图片于北京时间 09:54 验证，内容提交 `4c90fc9`，Worker 版本 `d9a87338-3db4-4cc9-97e0-270516e5ab20`，5 个 URL 已提交 IndexNow。主搜索说法：免费商用中文字体、思源黑体下载、得意黑网页字体；来源和实测范围见 SOURCES.md 的 Q04 记录。
@@ -180,5 +180,6 @@
 | 2026-12-10 | Q36：Azure 学生账户领取、余额查询与续期（中英双语 + GitHub 学生包回链） | https://www.oiov.dev/blog/azure-for-students-credit | `5b6b7f7` | 已上线，10:15（北京时间）验证；Worker `156f92d2-125d-4c0b-945d-4af52819356d`，5 个 URL 已提交 IndexNow |
 | 2026-12-12 | Q04：免费商用中文字体、真实样张与网页接入（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/free-commercial-chinese-fonts | `4c90fc9` | 已上线，09:54（北京时间）验证；Worker `d9a87338-3db4-4cc9-97e0-270516e5ab20`，5 个 URL 已提交 IndexNow |
 | 2026-12-13 | Q16：restic 快照备份、误删与单文件恢复（中英双语 + rclone crypt 回链） | https://www.oiov.dev/blog/restic-backup-restore | `710571e` | 已上线，10:04（北京时间）验证；Worker `de122bda-f935-4444-b07b-e606da6e0c12`，6 个 URL 已提交 IndexNow |
+| 2026-12-14 | Q03：LocalSend 文件互传、浏览器接收与设备发现排错（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/localsend-file-transfer | `36371fd` | 已上线，10:13（北京时间）验证；Worker `821d7da0-852c-48c8-80ad-9645527d249c`，4 个 URL 已提交 IndexNow |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
