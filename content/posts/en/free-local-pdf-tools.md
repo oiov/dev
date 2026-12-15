@@ -4,7 +4,7 @@
   "slug": "free-local-pdf-tools",
   "description": "Merge, split, and compress PDFs locally for free using Stirling PDF v3.5.0 (Desktop Local Only or Docker) and Poppler + Ghostscript CLI — with real 300/200 DPI benchmarks.",
   "publishedAt": "2026-12-08T01:49:00.000Z",
-  "updatedAt": "2026-12-08T01:49:00.000Z",
+  "updatedAt": "2026-12-15T01:48:49.786Z",
   "categories": ["Developer Tools", "Self-Hosting"],
   "cover": "/article/free-local-pdf-tools/images/cover.webp",
   "faq": [
@@ -45,6 +45,8 @@ On macOS Apple Silicon (Poppler `24.11.0` and Ghostscript `10.04.0`), testing ag
 | **PDF24 Creator** | Windows | Yes | Full offline Windows desktop PDF suite | Free for personal and commercial use |
 
 If you already run a small VPS or homelab for containers (similar to [self-hosting Open WebUI](/en/blog/deploy-openwebui)), Docker gives you Stirling PDF's full OCR and Office conversion stack. Otherwise, Desktop Local Only or the CLI tools are faster to start with.
+
+For searchable scans without a container, the [local OCRmyPDF guide](/en/blog/ocrmypdf-searchable-pdf) adds a Chinese and English text layer, with downloadable samples, observed recognition errors, and mixed-page handling.
 
 ## Stirling PDF v3.5.0: Desktop Offline vs. Docker Self-Hosting
 

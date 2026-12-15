@@ -4,7 +4,7 @@
   "slug": "free-local-pdf-tools",
   "description": "用 Stirling PDF 离线版、Docker 自托管和 Poppler + Ghostscript 本地免费合并、拆分、压缩 PDF，附实测数据与免费边界。",
   "publishedAt": "2026-12-08T01:49:00.000Z",
-  "updatedAt": "2026-12-08T01:49:00.000Z",
+  "updatedAt": "2026-12-15T01:48:49.786Z",
   "categories": ["工具分享"],
   "cover": "/article/free-local-pdf-tools/images/cover.webp",
   "faq": [
@@ -47,6 +47,8 @@
 | **PDF24 Creator** | Windows | 留在本机 | Windows 离线全套 PDF 桌面工具箱 | 官方标明个人与商业免费 |
 
 只是偶尔合几份报销单、拆几页合同，装一个 Stirling PDF 桌面版或 PDF Arranger 最省事；如果手里本来就有 VPS 或 NAS 跑容器（类似[自建 Open WebUI](/blog/deploy-openwebui)），再把 Stirling PDF 的 Docker 版放上去补齐 OCR 和 Office 转换。
+
+只需要让扫描资料可以搜字、复制，也可以直接在本机用 [OCRmyPDF 给扫描 PDF 加文字层](/blog/ocrmypdf-searchable-pdf)。那篇附了中英混排样张、实际错字和混合页面的处理办法，不需要启动容器。
 
 ## Stirling PDF：桌面离线、Docker 自托管与免费边界
 
