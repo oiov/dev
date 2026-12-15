@@ -32,13 +32,14 @@
 | Q15 远程组网 | [V2EX：异地/外网回家方案](https://www.v2ex.com/t/1126083) | 搜索线索。比较使用场景，实际步骤查 Tailscale 当前文档。 |
 | Q16 文件备份 | [V2EX：个人数据备份方案](https://www.v2ex.com/t/1154883)；[restic 脚本审查请求](https://www.v2ex.com/t/1180198) | 搜索线索。优先原生命令与恢复演示，不运行未审查的备份脚本。 |
 | Q17 网站监控 | [LINUX DO：Uptime Kuma 部署线索](https://linux.do/t/topic/31141)；[更新问题](https://linux.do/t/topic/244409) | 2026-12-09 两页均停留在验证页，未取得首帖和回复；部署版本、状态页与通知行为从官方资料和本地测试确认，详见 Q17 发布记录。 |
+| Q20 扫描 PDF | [V2EX：Linux 下有什么好用的 PDF OCR 识别软件](https://www.v2ex.com/t/886011) | 2026-12-15 已读 2022 年原帖与全部 5 条回复，采用中文识别后继续保存 PDF 的需求；版本、命令和识别质量从当日官方资料与自制样张确认。 |
 | Q21 Mac 环境 | [少数派：Homebrew 使用指北](https://sspai.com/post/56009)；[开发环境与 Brewfile](https://go-post.sspai.com/post/106465) | 搜索线索。前者导航加载超时，未完整读文。命令和当前 Bundle 行为用官方文档与测试确认。 |
 | Q23 重装 | [贴吧：电脑重装系统吧](https://tieba.baidu.com/f?kw=电脑重装系统) | 搜索入口，非已筛选的教程。用来找断网、驱动、备份问题；不采用修改镜像、破解激活和不明下载包。 |
 | Q24 启动 U 盘 | [吾爱：Ventoy 原版工具分享](https://www.52pojie.cn/thread-1925981-1-1.html) | 搜索线索。版本和安装包用官方来源，旧帖不用于判断当前兼容性。 |
 | Q25 假官网 | [卡饭：浏览器防护讨论](https://bbs.kafan.cn/thread-2293850-1-1.html) | 读过正文与多条回复。保留假官网、扩展权限与误报问题；排除激活码和未独立验证的拦截率，不照单安装所有扩展。 |
 | Q29 Steam 家庭 | [贴吧：旧共享机制问题](https://tieba.baidu.com/p/8494462623) | 读过正文，2023 年旧机制，只能说明历史问题。现行规则必须回 Steam 官方 FAQ，不把旧回复当教程。 |
 
-Q18–Q20、Q22、Q26–Q28、Q30–Q40 目前主要来自官方项目与具体使用问题，还没有筛选好的社区正文；不为凑来源添加不相关帖子。
+Q18–Q19、Q22、Q26–Q28、Q30–Q40 目前主要来自官方项目与具体使用问题，还没有筛选好的社区正文；不为凑来源添加不相关帖子。
 
 ## 官方文档、项目和资源入口
 
@@ -65,7 +66,7 @@ Q18–Q20、Q22、Q26–Q28、Q30–Q40 目前主要来自官方项目与具体�
 | Q17 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | 可访问 |
 | Q18 | [ntfy 文档](https://docs.ntfy.sh/) | 可访问 |
 | Q19 | [Paperless-ngx 官方仓库](https://github.com/paperless-ngx/paperless-ngx)；[项目文档](https://docs.paperless-ngx.com/) | 仓库可访问，文档本次 HTTP 403 |
-| Q20 | [OCRmyPDF 文档](https://ocrmypdf.readthedocs.io/en/latest/) | 可访问 |
+| Q20 | [OCRmyPDF 文档](https://ocrmypdf.readthedocs.io/en/stable/) | 2026-12-15 已读安装、语言包、Cookbook、已有文字错误与数字签名说明；17.15.1 Release、许可和样张实测见 Q20 发布记录。 |
 | Q21 | [Homebrew Bundle 与 Brewfile](https://docs.brew.sh/Brew-Bundle-and-Brewfile) | 可访问 |
 | Q22 | [Microsoft WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) | 可访问 |
 | Q23 | [Windows 11 官方下载](https://www.microsoft.com/software-download/windows11) | 待取原文，本次 HTTP 403 |
@@ -423,6 +424,24 @@ site:sspai.com/post 产品名 入门 / 工作流
 - 上线验证：2026-12-14 10:13（Asia/Shanghai），[中文正式文章](https://www.oiov.dev/blog/localsend-file-transfer)、[英文正式文章](https://www.oiov.dev/en/blog/localsend-file-transfer)、工具分享回链 HTTP 200；正式标题、正文、各自唯一 canonical、双向 hreflang 正确，SSR 各有一份 BlogPosting 与 BreadcrumbList。全部追问已在正文解释，本篇没有额外重复 FAQ。中英文列表、tools 分类、sitemap、双语 RSS 和 llms.txt 均包含新文。两张正式图片 HTTP 200、image/webp，解码尺寸和 SHA-256 均与本地一致；正式英文手机页面无横向溢出。验证报告、截图与日志在 `/tmp/oiov-localsend-research/`。
 - 发布：内容提交 `36371fda21e7c8971e84f165a1dde83a0a9e1ab6` 已推送 `origin/main`；`pnpm run deploy` 部署 Worker `oiov-blog`，版本 `821d7da0-852c-48c8-80ad-9645527d249c`。资源上传由 Wrangler 自动重试一次后成功，没有重复创建部署。GitHub 提示原地址已迁移至 `oiov/dev`，origin 推送正常，未修改 remote。上线记录另作文档提交推送，无需再次部署；原有技能改动保留在工作区。
 - IndexNow：通过现有 OpenSEO 项目提交新中英文文章、`share-tools` 更新及 tools 分类共 4 个 URL，返回 `submitted`；正式根路径 key 文件以带标识的校验请求取得 HTTP 200，内容匹配。提交不代表 Google 已收录。T+14（2026-12-28）抽查索引与 canonical，T+28（2027-01-11）复盘 GSC 展示、CTR 和排名，未创建额外定时任务。
+
+### Q20｜扫描 PDF 也能搜字：用 OCRmyPDF 补上文字层
+
+- 核对日期：2026-12-15（Asia/Shanghai）。当日此前无新文，优先排期 Q40 已于 12-02 上线，选择尚未完成的技术题 Q20 补位；12-20 原 Q20 槽位不重复发布。面向想在扫描资料里搜索、复制中文的读者，新增价值为可下载样张、实际识别错误、完整文本导出，以及少量电子页脚导致扫描页被跳过的复现。站内无同题专文，新文连接本地 PDF 工具文与 restic；中英文 PDF 工具文均补回链并更新 `updatedAt`。
+- 主搜索说法：OCRmyPDF 中文识别、扫描 PDF 加文字层。OpenSEO 复用项目 `6aa9e1dd-51aa-4bcf-a1f5-533f16f0a8c7`，查询 GSC / GA4 机会与建议词，范围 2026-11-15 至 2026-12-12；英文 `/en/blog/free-local-pdf-tools` 有 43 次展示、1 次点击、平均排名约 9.81，GSC query contains `ocr` 返回 0 行。增量研究使用美国 2840、英文，一次种子 `ocrmypdf`，月搜索量估计 1,600、KD 12，`how to use ocrmypdf` 为 20；其余无关 PDF 泛词未采用。这些是工具对美国英文市场的估计，中文搜索量未取得，不作本站流量预测。
+- 搜索与社区：Google 中文检索 `OCRmyPDF 中文 文字层 扫描PDF`，页面地区显示 Hong Kong；结果包含多语言配置、繁中文字层修复、官方中文 README 与旧教程。摘要只用于发现问题，未采用摘要中的功能与识别率。实际读取 [V2EX 886011](https://www.v2ex.com/t/886011) 首帖及全部 5 条回复，提问为在 Linux 上识别中文并继续保存 PDF；原帖 2022 年，未把旧回复里的体验当作当前测试结果。
+- 已读取的一手资料：
+  - [v17.15.1 Release](https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.15.1)，GitHub 认证 API 核对发布时间 2026-12-06 05:42:16 UTC；[PyPI](https://pypi.org/project/ocrmypdf/17.15.1/) 元数据确认同版本与 Python >=3.11，实际装入临时 venv；[LICENSE](https://github.com/ocrmypdf/OCRmyPDF/blob/main/LICENSE) 核对 MPL-2.0 许可。
+  - [安装](https://ocrmypdf.readthedocs.io/en/stable/installation.html)、[语言包](https://ocrmypdf.readthedocs.io/en/stable/languages.html)、[Cookbook](https://ocrmypdf.readthedocs.io/en/stable/cookbook.html)、[常见错误](https://ocrmypdf.readthedocs.io/en/stable/errors.html)与[数字签名说明](https://ocrmypdf.readthedocs.io/en/stable/pdfsecurity.html)。核对语言必须指定、sidecar 不含原有文字、`--skip-text` 按整页跳过、`--redo-ocr` 与 `--force-ocr` 的区别、17 版 `--mode` 别名、普通 PDF 输出与图像处理影响。部分文档仍保留旧版默认输出说明，正文明确使用 `--output-type pdf`；以安装版本的 `--help` 确认选项。
+  - [Homebrew OCRmyPDF](https://formulae.brew.sh/formula/ocrmypdf)、[tesseract-lang](https://formulae.brew.sh/formula/tesseract-lang) 的官方 formula JSON，核对包名、版本及中文数据安装入口；中文测试文件取自 [tessdata_fast 4.1.0](https://github.com/tesseract-ocr/tessdata_fast/tree/4.1.0)，SHA-256 为 `a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730`。私有测试目录复用本机 Tesseract 的英文数据、osd 和 configs，不改系统安装。
+- 实测：macOS Apple Silicon，Python 3.14.3、OCRmyPDF 17.15.1、Tesseract 5.5.0。ReportLab 自制中英混排页经 Poppler 以 300 DPI 渲染，再用 img2pdf 封成单页纯图片 PDF；处理前 `pdftotext` 仅有换页符。用正文的中文/英文语言参数、`--output-type pdf --optimize 0 --sidecar` 后，扫描原件 285,008 bytes、结果 299,169 bytes；“加密 / 恢复 / 备份”、`OIOV-OCR-2026-1215`、`128.50` 均可提取。原文“先”识别成“移”，“重要金额”多出“人”，原样保留在文本和对照图中。前后页面用 Poppler 以 120 DPI 渲染为 993×1404，RGB 像素差异为空；该结果仅对应此样张与参数，不推断其他 PDF 全部保持原样。
+- 模式与漏页验证：直接再次处理已有 OCR 的结果返回退出码 6；含独立电子文字页和扫描页的两页 PDF，用 `--skip-text` 后保留电子文字并补扫描页 OCR。给同一张扫描页加 `DIGITAL-FOOTER` 后，`--skip-text` 跳过整页，最终只提取到页脚。对已有 OCR 的样张使用 `--redo-ocr` 成功。混合文档 sidecar 不含 `EXISTING-DIGITAL-TEXT`，从最终 PDF 使用 `pdftotext -layout` 能同时取到原有文字和新 OCR。正文中的语言参数与实际成功命令逐一比对通过。
+- 范围：样张全部自制，不含私人资料，没有处理读者文件或修改其他正式服务。Windows / Ubuntu 包安装、真实扫描仪、手写体、数字签名合同、纠偏旋转、RapidOCR 与表格转 Excel 未作实测；有关行为归属官方说明，没有写成亲身使用结果。原始 PDF 与处理结果分别公开供下载，生产文件字节与本地一致。
+- 配图：本站 Nbility 脚本调用 `gpt-image-2-5-sunburst`、API quality high，一次提交成功；概念封面 `cover.webp` 为 1536×1024、86,012 bytes。解释图由真实 PDF 渲染与真实 `pdftotext -layout` 输出排版后用 ego-browser 截图，`sample-and-text.webp` 为 1200×860、54,192 bytes。两图与页面裁切均已查看，解释图可点击原图查看。密钥、任务状态、虚拟环境、中间 PDF、原始截图和日志保存在仓库外 `/tmp/oiov-ocrmypdf-research/` 与私有生图缓存，公共目录只有两张最终 WebP 和两份测试样张。
+- 验证：`pnpm check`（44 篇中文 + 17 篇英文、Biome、83 locale keys、11 项单元测试、TypeScript）、`pnpm build`、部署构建及 `git diff --check` 通过，构建保留已有 chunk 体积提示。ego-browser 检查中英文 1440×1000 桌面和 390×844 手机页面；中英文手机 scrollWidth 为 390，两张表均 350px，长命令在代码块内滚动，目录跳转、中英互切、两条 FAQ、封面和图链正常。浏览器下载样张成功且 SHA-256 与本地相同。GitHub hosted [CI #49445845848](https://github.com/oiov/dev/actions/runs/49445845848) 的 check/build/e2e 全部成功，未启动本地 runner。
+- 上线验证：2026-12-15 10:33（Asia/Shanghai），[中文正式文章](https://www.oiov.dev/blog/ocrmypdf-searchable-pdf)、[英文正式文章](https://www.oiov.dev/en/blog/ocrmypdf-searchable-pdf)及两篇 PDF 工具文回链 HTTP 200；标题、正文（中文 DOM 正文 3,477 字符）、唯一 canonical、双向 hreflang 和两条 FAQ 正确，两个 SSR 页面各有一份 BlogPosting / FAQPage / BreadcrumbList。中英文列表、tools 分类、sitemap、双语 RSS 与 llms.txt 均包含新文。正式图片均 HTTP 200、image/webp，尺寸与 SHA-256 匹配；两份 PDF 均 HTTP 200、application/pdf，SHA-256 匹配。
+- 发布：内容提交 `09255f7240e284bd8051d5d605a53937112a677b` 已推送 `origin/main`；`pnpm run deploy` 部署 Worker `oiov-blog`，版本 `07133221-5d3c-4c37-943d-6ca570905942`，仅部署一次。GitHub 提示仓库已迁移至 `oiov/dev`，origin 推送正常，未修改 remote。上线记录另作文档提交推送，无需再次部署；原有写作技能改动留在工作区。
+- IndexNow：提交两篇新文章、两篇 PDF 工具文更新与 tools 分类共 5 个 URL，返回 `submitted`；正式根路径 key 文件以带任务标识的校验请求取得 HTTP 200，内容匹配。提交不代表 Google 已收录。T+14（2026-12-29）抽查索引与 canonical，T+28（2027-01-12）复盘 GSC 展示、CTR 与排名，未创建额外定时任务。
 
 ```text
 任务编号 / 暂定标题：

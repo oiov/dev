@@ -90,8 +90,8 @@
 - [ ] **Q19｜12-21｜把扫描件整理成能搜索的文档库**
   - 状态：待核对。主搜索说法：Paperless ngx 文档管理。
   - 切口：测试扫描件导入、OCR、标签和导出；中文语言包与资源占用实际验证。
-- [ ] **Q20｜12-22｜扫描 PDF 没法搜索，用 OCRmyPDF 加一层文字**
-  - 状态：待核对。主搜索说法：OCRmyPDF 中文 扫描 PDF。
+- [x] **Q20｜12-22｜扫描 PDF 没法搜索，用 OCRmyPDF 加一层文字**
+  - 状态：已上线。2026-12-15 因当日 Q40 已于 12-02 上线，选择尚未完成的技术题 Q20 补位，完成中英双语《扫描 PDF 也能搜字：用 OCRmyPDF 补上文字层》，补充中英文 PDF 工具文回链。使用 OCRmyPDF 17.15.1、Tesseract 5.5.0 与官方简体中文数据实测纯扫描页、已有文字重复处理、两页混合 PDF、单页电子页脚与重做 OCR；公开原始/处理后样张和真实提取对照，保留两处识别错误。`pnpm check`、`pnpm build`、桌面/手机预览及 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/ocrmypdf-searchable-pdf)、英文版、两张图片与两份 PDF 于北京时间 10:33 验证，内容提交 `09255f7`，Worker 版本 `07133221-5d3c-4c37-943d-6ca570905942`，5 个 URL 已提交 IndexNow。主搜索说法：OCRmyPDF 中文识别、扫描 PDF 加文字层；来源与实测范围见 SOURCES.md 的 Q20 记录。12-20 原优先槽位不重复开稿。
   - 切口：使用自制样例比较 OCR 前后搜索与复制效果，保留原件，展示识别失败的具体情况。
 - [ ] **Q21｜12-23｜换一台 Mac，用 Brewfile 找回常用软件**
   - 状态：待核对。主搜索说法：Homebrew Brewfile 迁移。
@@ -181,5 +181,6 @@
 | 2026-12-12 | Q04：免费商用中文字体、真实样张与网页接入（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/free-commercial-chinese-fonts | `4c90fc9` | 已上线，09:54（北京时间）验证；Worker `d9a87338-3db4-4cc9-97e0-270516e5ab20`，5 个 URL 已提交 IndexNow |
 | 2026-12-13 | Q16：restic 快照备份、误删与单文件恢复（中英双语 + rclone crypt 回链） | https://www.oiov.dev/blog/restic-backup-restore | `710571e` | 已上线，10:04（北京时间）验证；Worker `de122bda-f935-4444-b07b-e606da6e0c12`，6 个 URL 已提交 IndexNow |
 | 2026-12-14 | Q03：LocalSend 文件互传、浏览器接收与设备发现排错（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/localsend-file-transfer | `36371fd` | 已上线，10:13（北京时间）验证；Worker `821d7da0-852c-48c8-80ad-9645527d249c`，4 个 URL 已提交 IndexNow |
+| 2026-12-15 | Q20：OCRmyPDF 中文文字层、识别错误与混合页面处理（中英双语 + PDF 工具文回链） | https://www.oiov.dev/blog/ocrmypdf-searchable-pdf | `09255f7` | 已上线，10:33（北京时间）验证；Worker `07133221-5d3c-4c37-943d-6ca570905942`，5 个 URL 已提交 IndexNow；Q40 已发布，技术题补位 |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
