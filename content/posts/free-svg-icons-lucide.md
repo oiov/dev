@@ -4,6 +4,7 @@
   "slug": "free-svg-icons-lucide",
   "description": "Lucide 的 SVG 图标可免费商用，下载后就能放进自己的网页。附可离线打开的示例包和真实效果图，把许可保留、颜色调整、大小设置与按钮的无障碍标签一起讲清。",
   "publishedAt": "2026-12-18T01:42:13.933Z",
+  "updatedAt": "2026-12-18T02:11:23.000Z",
   "categories": ["工具分享", "建站"],
   "cover": "/article/free-svg-icons-lucide/images/cover.webp"
 }
@@ -159,3 +160,5 @@ lucide-demo/
 我会先把同一排按钮的图标尺寸、线宽和间距统一，再看哪些地方需要文字。下载和搜索容易认，业务里比较特别的动作，直接写清楚通常更省读者的时间。
 
 想继续把这一页做成自己的网站，可以接上之前整理的[免费商用中文字体](/blog/free-commercial-chinese-fonts)，再按 [Workers 静态小工具的部署方法](/blog/cloudflare-workers-free-tool)放到公开地址。先换成自己的按钮文字，点一遍、按一遍 `Tab`，一套图标就真正用上了。
+
+想给首屏或功能卡片配一枚立体图标，也可以试试我做的 [Iconce 图标生成器](/blog/iconce-icon-generator)：从原创素材开始换配色和材质，再把透明图片与 favicon 一起导出来。

@@ -4,6 +4,7 @@
   "slug": "free-svg-icons-lucide",
   "description": "Use free Lucide SVG icons in a small website, preserve their license notices, and fix color inheritance and accessible labels. Includes a tested offline demo.",
   "publishedAt": "2026-12-18T01:42:13.933Z",
+  "updatedAt": "2026-12-18T02:11:23.000Z",
   "categories": ["工具分享", "建站"],
   "cover": "/article/free-svg-icons-lucide/images/cover.webp"
 }
@@ -159,3 +160,5 @@ The [Lucide Static getting-started guide](https://lucide.dev/guide/static/gettin
 I would first align icon sizes, stroke widths, and spacing across one row of controls. Keep visible text for actions that readers would otherwise have to guess.
 
 To turn the example into a small website, add a typeface from the [free Chinese font guide](/en/blog/free-commercial-chinese-fonts) if you need Chinese text, then follow the [Workers static tool deployment guide](/en/blog/cloudflare-workers-free-tool). Change the button labels to your own actions, click through the page, and make one pass using `Tab`.
+
+For a 3D illustration on a hero or feature card, try my [Iconce icon generator](/en/blog/iconce-icon-generator). Start with original artwork, change its colors and material, then export transparent images and favicon files.
