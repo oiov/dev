@@ -4,7 +4,7 @@
   "slug": "share-tools",
   "description": "分享几个日常顺手的在线与开源效率工具，包含 Keep Video 视频字幕下载、AttachReady 图片与 PDF 附件预检压缩等。",
   "publishedAt": "2026-10-17T12:15:38.032Z",
-  "updatedAt": "2026-12-14T01:48:00.000Z",
+  "updatedAt": "2026-12-18T01:42:13.933Z",
   "categories": ["工具分享"],
   "cover": "/media/378c9dc1f94a5a24a9df.webp",
   "sanityId": "cc8c69b4-f945-4ab3-a7d9-177245468c57"
@@ -47,3 +47,7 @@ CCMAX 是面向 Claude 和 Claude Code 用户的独立英文资料站，提供 P
 ### LocalSend
 
 手机和电脑连在能互访的同一局域网时，可以用免费的 LocalSend 直接传文件和文字，无需注册账号。[LocalSend 文件互传指南](/blog/localsend-file-transfer)整理了官方下载入口、客户端发送、临时浏览器接收和搜不到设备时的排查办法，也记录了官方 CLI 的传输验证结果。
+
+### Lucide SVG 图标
+
+给网页里的搜索、下载和菜单按钮配图标，可以从免费的 Lucide 开始。[这篇 SVG 图标使用指南](/blog/free-svg-icons-lucide)附了可离线打开的示例包和真实效果图，讲清商用时的许可保留、图标跟随文字变色，以及纯图标按钮的无障碍标签。
