@@ -468,3 +468,17 @@ site:sspai.com/post 产品名 入门 / 工作流
 未解决的问题 / 下一步：
 状态 / 正式 URL / 提交 / 部署版本：
 ```
+
+
+### P04｜做了个图标生成器 Iconce，给项目配一套有质感的图标
+
+- 核对日期：2026-12-18（Asia/Shanghai），用户指定介绍其自有产品 `iconce.com`，当天 Q31 已上线，本篇为加发。用户随后要求弱化付费介绍，并将“小项目”改为“项目”；成稿同步采用，英文版移除规模限定。切口是从原创图标到材质版本、透明图片和网站图标包的真实使用过程，不重复 Q31 的 SVG 按钮接入教程。
+- 一手依据：实读 [官网](https://iconce.com/)、[Cinder Rocket 素材页及原创许可](https://iconce.com/icons/cinder-rocket)、[工作室](https://iconce.com/studio)、[帮助入口](https://iconce.com/docs)及[积分说明](https://iconce.com/pricing)。本地只读检查 `/Users/songjunxi/Desktop/repos/icon/icon-once` 中 `content/docs/{prepare-an-icon,export-transparent-png,edit-a-3d-icon-with-ai,connect-an-agent}.zh.md`、`content/blog/3d-icon-or-glb.zh.md` 和导出实现 `src/lib/studio-export/{types,platforms}.ts`。正文按用途链接中文产品文档，未公布源代码仓库、未称产品开源，未改动 Iconce 源码。
+- 操作与证据：在用户已登录的 Chromium 中从 Cinder Rocket 详情页带入工作室，命名独立教程示例，选择 Gold 材质并保存 Version 2，原稿 Version 1 保留。检查 3D 材质面板，实测导出透明 PNG 和 Web / PWA / favicon ZIP。PNG 下载到仓库外 `/tmp/oiov-iconce-rocket.png`，Pillow 确认 512 × 512、RGBA、alpha 范围 0–255。ZIP 下载到 `/tmp/oiov-iconce-web.zip`，解包读取 11 个条目，确认 16/32/48/180/192/512 像素 PNG、512 maskable PNG、favicon.ico、manifest.webmanifest、README.txt、manifest.json，PNG 尺寸与面板一致；未宣称已导入 iOS/Android 工程。
+- 内容与图片：中文 `/blog/iconce-icon-generator`、英文 `/en/blog/iconce-icon-generator`；两张真实工作室截图在拍摄前隐藏用户头像，转 WebP 后分别 33,040 / 35,826 字节；概念封面通过既有 Nbility 生图脚本生成，124,542 字节。AI 助手与文本生成段落为依据产品文档给出的输入示例，本次没有执行收费图像生成，也未声称对应输出已实测。只在相应段落说明图像生成使用积分和注册体验积分，没有价格表。明确图片工艺、矢量路径和几何模型导出的区别；原创图库许可按素材页描述，第三方素材保留自身授权条件。
+- 内链：新稿连接 Lucide 图标文与 Workers 部署文；Lucide 双语稿补充返回 Iconce 教程的自然链接。`content/projects.json` 将 Iconce 的旧 `icon.like.do` 更新为 `https://iconce.com`，简介同步当前工作台能力。
+- 搜索依据：OpenSEO 项目 `6aa9e1dd-51aa-4bcf-a1f5-533f16f0a8c7`，连接 `sc-domain:oiov.dev`。2026-12-18 查询 2026-11-18 至 2026-12-15、query contains `icon`，返回 0 行；未取得相关查询表现，未购买关键词搜索量。主搜索说法：Iconce 图标生成器、在线 3D 图标制作、favicon 图标导出。主题由用户指定，依据真实产品和教程增量推进。
+- 验证与发布：`pnpm check` 通过（11 项单元测试、locale parity、类型检查），`pnpm build` 与 `pnpm run deploy` 内的再次生产构建通过；桌面和 390 × 844 手机预览确认标题、封面、正文截图和表格，表格宽 350px、页面无横向溢出。内容提交 `342244fdee464688189be87f0c15b637bbb46356` 已推送 `origin/main`；[GitHub hosted CI](https://github.com/oiov/dev/actions/runs/50211171036) 的 check/build/e2e 全部通过，没有启动本地 runner。Worker 版本 `be6bb453-097c-4655-a16d-afda9f821900`。
+- 正式验证：北京时间 10:51 已确认中文页面标题使用“项目”、canonical 与中英 hreflang 正确、正文包含实际导出结果；英文页面与三张 WebP 资源在正式站浏览器 fetch 中全部返回 HTTP 200，解码尺寸正确，项目页含正式 `iconce.com` 地址。Python urllib 请求被站点防护返回 403，改用浏览器会话完成验证。9 个新增或变更 URL（两篇新文、两篇回链文、四个分类页、项目页）已由 OpenSEO 成功提交 IndexNow。
+- 复查：T+14（2027-01-01）检查中英页面收录与 canonical；T+28（2027-01-15）检查品牌词、图标制作与导出相关查询的展示和点击。本文没有为这些复查创建调度任务。
+

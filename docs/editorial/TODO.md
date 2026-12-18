@@ -149,6 +149,8 @@
 - [x] **P02｜换台电脑继续开发，.env 和 API Key 怎么同步？**：已上线；2026-12-06 按用户指定场景加发，整理密码管理器、集中式密钥服务、加密 Git、pass、chezmoi、Vercel 和加密文件同步七条路线。用 dotenvx 2.38.2、假变量和两个本地目录验证 Git 克隆后缺私钥失败、补回私钥成功；完成封面、桌面/手机预览及内链检查。`pnpm check`、`pnpm build` 和 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/sync-dev-env-secrets)及封面于北京时间 11:04 验证，内容提交 `cde2682`；主搜索说法：跨设备同步环境变量、.env 密钥同步。来源、实测范围及部署版本见 SOURCES.md 的 P02 记录。
 - [x] **P03｜CCMax AI 小铺代理交付手册**：已上线；2026-12-09 按用户提供的 17 页 PDF 整理，保留代理模式、分站设置、商品定价、售后和运营的原有结构，操作入口替换为 `shop.ccmax.dev`；核对当前后台的域名绑定等菜单，选用不含上游域名和私人信息的教程截图。`pnpm check`、`pnpm build`、桌面/手机预览及 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/ccmax-agent-guide)与四张图片于北京时间 21:57–22:00 验证，内容提交 `5e8aae2`，Worker 版本 `d844d6b1-ba81-4b0d-959f-73a00d1180d3`，4 个相关 URL 已提交 IndexNow。来源与验证范围见 SOURCES.md 的 P03 记录。
 
+- [x] **P04｜Iconce 图标生成器介绍与使用**：已上线；2026-12-18 用户指定加发，完成中英双语《做了个图标生成器 Iconce，给项目配一套有质感的图标》。按用户要求以效果和操作为主，不展开套餐与价格，标题及正文不限定项目规模。实测 Cinder Rocket 原创素材带入工作室、Gold 材质新版本、512 × 512 透明 PNG 和含 11 个文件的 Web 图标包；同步更新项目页正式域名，补充 Lucide 双语文章回链。`pnpm check`、生产构建、桌面/390px 手机预览与 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/iconce-icon-generator)、英文版及三张图片于北京时间 10:51 验证，内容提交 `342244f`，Worker `be6bb453-097c-4655-a16d-afda9f821900`，9 个 URL 已提交 IndexNow。主搜索说法：Iconce 图标生成器、在线 3D 图标制作、favicon 图标导出；来源与实测范围见 SOURCES.md 的 P04 记录。
+
 ## 每次日更的执行 TODO
 
 1. 读仓库 `AGENTS.md`、`git status --short`、本站 `oiov-blog-content` 技能、本清单和来源表。确认日期，检查当天是否已有文章上线，避免重复发布。
@@ -183,5 +185,7 @@
 | 2026-12-14 | Q03：LocalSend 文件互传、浏览器接收与设备发现排错（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/localsend-file-transfer | `36371fd` | 已上线，10:13（北京时间）验证；Worker `821d7da0-852c-48c8-80ad-9645527d249c`，4 个 URL 已提交 IndexNow |
 | 2026-12-15 | Q20：OCRmyPDF 中文文字层、识别错误与混合页面处理（中英双语 + PDF 工具文回链） | https://www.oiov.dev/blog/ocrmypdf-searchable-pdf | `09255f7` | 已上线，10:33（北京时间）验证；Worker `07133221-5d3c-4c37-943d-6ca570905942`，5 个 URL 已提交 IndexNow；Q40 已发布，技术题补位 |
 | 2026-12-18 | Q31：Lucide 免费 SVG 图标、颜色继承与无障碍按钮（中英双语 + 离线示例包） | https://www.oiov.dev/blog/free-svg-icons-lucide | `76a8567` | 已上线，10:05（北京时间）验证；Worker `e3d5eeb4-e3a5-4c23-b783-d81fa90fb546`，5 个 URL 已提交 IndexNow；Q19 容器环境不可用，候补补位 |
+
+| 2026-12-18 | P04：Iconce 图标生成器、材质版本与透明图片 / favicon 导出（中英双语） | https://www.oiov.dev/blog/iconce-icon-generator | `342244f` | 已上线，10:51（北京时间）验证；Worker `be6bb453-097c-4655-a16d-afda9f821900`，9 个 URL 已提交 IndexNow；用户指定加发 |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
