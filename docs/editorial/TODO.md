@@ -88,7 +88,7 @@
   - 状态：待核对。主搜索说法：ntfy 消息推送 自建。
   - 切口：一条测试通知、手机订阅、鉴权与主题权限；公共服务和自托管分开核对额度与限制。
 - [ ] **Q19｜12-21｜把扫描件整理成能搜索的文档库**
-  - 状态：待核对。主搜索说法：Paperless ngx 文档管理。
+  - 状态：待核对。2026-12-18 按优先排期检查时，本机 Docker daemon 无法连接，未开始文档库实测，当日改用候补 Q31；本题留待容器环境可用后验证。主搜索说法：Paperless ngx 文档管理。
   - 切口：测试扫描件导入、OCR、标签和导出；中文语言包与资源占用实际验证。
 - [x] **Q20｜12-22｜扫描 PDF 没法搜索，用 OCRmyPDF 加一层文字**
   - 状态：已上线。2026-12-15 因当日 Q40 已于 12-02 上线，选择尚未完成的技术题 Q20 补位，完成中英双语《扫描 PDF 也能搜字：用 OCRmyPDF 补上文字层》，补充中英文 PDF 工具文回链。使用 OCRmyPDF 17.15.1、Tesseract 5.5.0 与官方简体中文数据实测纯扫描页、已有文字重复处理、两页混合 PDF、单页电子页脚与重做 OCR；公开原始/处理后样张和真实提取对照，保留两处识别错误。`pnpm check`、`pnpm build`、桌面/手机预览及 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/ocrmypdf-searchable-pdf)、英文版、两张图片与两份 PDF 于北京时间 10:33 验证，内容提交 `09255f7`，Worker 版本 `07133221-5d3c-4c37-943d-6ca570905942`，5 个 URL 已提交 IndexNow。主搜索说法：OCRmyPDF 中文识别、扫描 PDF 加文字层；来源与实测范围见 SOURCES.md 的 Q20 记录。12-20 原优先槽位不重复开稿。
@@ -125,7 +125,7 @@
 
 - [ ] **Q29｜Steam 家庭现在怎么共享游戏**：待核对；重新按当前官方 FAQ 解释家庭资格、游戏副本、退出限制和 DLC，不沿用 2023 年旧帖规则，不做陌生人拼车教程。
 - [ ] **Q30｜用 Calibre 整理自己的电子书库**：待核对；导入、元数据、格式兼容和设备传输，素材用自有或允许使用的书，不写 DRM 绕过。
-- [ ] **Q31｜开源 SVG 图标去哪里找，网站里怎么用**：待核对；以 Lucide 为例核对许可、导入、大小和无障碍标签，可关联 Iconce。
+- [x] **Q31｜开源 SVG 图标去哪里找，网站里怎么用**：已上线；2026-12-18 因 Q19 容器环境不可用，选择免费工具候补，完成中英双语《免费 SVG 图标，用 Lucide 给网页配一套顺手的按钮》，补充工具汇总页回链。核对 Lucide 官方图标库、完整 ISC / Feather MIT 许可、Static 与无障碍指南，用官方 `lucide-static 1.94.0` 的七个 SVG 制作离线示例包；验证内联与 img 颜色差异、主题与收藏切换、键盘操作、无障碍树名称和 ZIP 解压后断网打开。封面、真实截图、桌面/手机预览、`pnpm check`、`pnpm build` 及 GitHub hosted CI（11 项单元测试、13 项 e2e 通过）完成。[正式文章](https://www.oiov.dev/blog/free-svg-icons-lucide)、英文版、两张图片和 ZIP 于北京时间 10:05 验证，内容提交 `76a8567`，Worker `e3d5eeb4-e3a5-4c23-b783-d81fa90fb546`，5 个 URL 已提交 IndexNow。主搜索说法：免费 SVG 图标、Lucide 图标商用、SVG currentColor 不变色；来源与实测范围见 SOURCES.md 的 Q31 记录。
 - [ ] **Q32｜免费图片素材怎么找，商用前查哪些条款**：待取原文；从 Unsplash 等原始许可入手，区分照片许可与人物、商标等其他权利；许可页面取到后再写。
 - [ ] **Q33｜找英文公版电子书，从 Project Gutenberg 开始**：待取原文；下载格式、作者检索、设备阅读与地区版权差异，不推荐盗版书库。
 - [ ] **Q34｜想学前端，MDN 的免费课程从哪一节开始**：待核对；按实际基础给出 HTML/CSS/JavaScript 学习顺序，做一个小页面验证学习路径。
@@ -182,5 +182,6 @@
 | 2026-12-13 | Q16：restic 快照备份、误删与单文件恢复（中英双语 + rclone crypt 回链） | https://www.oiov.dev/blog/restic-backup-restore | `710571e` | 已上线，10:04（北京时间）验证；Worker `de122bda-f935-4444-b07b-e606da6e0c12`，6 个 URL 已提交 IndexNow |
 | 2026-12-14 | Q03：LocalSend 文件互传、浏览器接收与设备发现排错（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/localsend-file-transfer | `36371fd` | 已上线，10:13（北京时间）验证；Worker `821d7da0-852c-48c8-80ad-9645527d249c`，4 个 URL 已提交 IndexNow |
 | 2026-12-15 | Q20：OCRmyPDF 中文文字层、识别错误与混合页面处理（中英双语 + PDF 工具文回链） | https://www.oiov.dev/blog/ocrmypdf-searchable-pdf | `09255f7` | 已上线，10:33（北京时间）验证；Worker `07133221-5d3c-4c37-943d-6ca570905942`，5 个 URL 已提交 IndexNow；Q40 已发布，技术题补位 |
+| 2026-12-18 | Q31：Lucide 免费 SVG 图标、颜色继承与无障碍按钮（中英双语 + 离线示例包） | https://www.oiov.dev/blog/free-svg-icons-lucide | `76a8567` | 已上线，10:05（北京时间）验证；Worker `e3d5eeb4-e3a5-4c23-b783-d81fa90fb546`，5 个 URL 已提交 IndexNow；Q19 容器环境不可用，候补补位 |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
