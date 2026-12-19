@@ -27,9 +27,9 @@
 
 ## 第 1 周：先发容易上手的实用工具
 
-- [ ] **Q01｜12-03｜Windows 和 iPhone 怎么同步 Obsidian 笔记**
-  - 状态：待核对。主搜索说法：Obsidian Windows iPhone 同步。
-  - 切口：官方同步、iCloud、Git 的适用设备与冲突处理；至少走通一种可验证方案。涉及 iPhone 的操作没有设备就明确依赖，必要时改成桌面教程。
+- [x] **Q01｜12-03｜Windows 和 iPhone 怎么同步 Obsidian 笔记**
+  - 状态：已上线。2026-12-19 按优先排期完成中英双语《Obsidian 免费同步怎么选，先看你用哪几台设备》，补充工具汇总页回链。核对 iCloud 的苹果设备推荐与 Windows 风险提示、Remotely Save 个人 OneDrive 应用目录的免费范围和前台同步条件；用 macOS、Git 2.50.1 的两个独立目录与本地远端完成初次克隆校验、同段修改冲突、手动合并、删除传播与旧版本恢复，附四文件测试笔记库 ZIP。`pnpm check`、`pnpm build`、桌面/手机预览和 GitHub hosted CI（11 项单元测试、13 项 e2e 通过，1 项条件跳过）完成。[正式文章](https://www.oiov.dev/blog/obsidian-free-sync)、英文版、封面和示例包于北京时间 11:49 验证，内容提交 `f391199`，Worker `5a3b5b59-24bb-4b79-b28e-08c8ec404548`，4 个 URL 已提交 IndexNow。主搜索说法：Obsidian 免费同步、Obsidian Windows iPhone 同步；移动端依据与桌面实测范围见 SOURCES.md 的 Q01 记录。
+  - 切口：按设备组合选择同步方法，说明 iCloud 目录、插件连接类型与免费边界，并用独立测试库练习桌面 Git 交接和恢复；未将本机双目录实验称为 iPhone 或 Windows 实测。
 - [x] **Q02｜12-04｜把 PDF 合并、拆分、压缩做成一个本地工具箱**
   - 状态：已上线。2026-12-08 按 `SELECTION.md` 12-08“免费工具”槽位完成中英双语《合并、拆分、压缩 PDF 不用充会员：Stirling PDF 与本地免费方案》（`/blog/free-local-pdf-tools` & `/en/blog/free-local-pdf-tools`），同步更新 `/blog/share-tools` 内链。核对 Stirling PDF `v3.5.0` Local Only 桌面版与 Docker 自托管免费/credits 边界、PDF Arranger（GPL-3.0）与 PDF24 Creator，并在 macOS Apple Silicon 上实测 Poppler `24.11.0` + Ghostscript `10.04.0`（合并抽页保留文字层、`/ebook` 压降 86.4%、200 DPI 扫描件加 `-dColorImageDownsampleThreshold=1.0` 压降 63.4%）。`pnpm check`、`pnpm build`、桌面/手机预览及正式生产页面验证通过，北京时间 10:06 验证上线，内容提交 `dcf0e0a`，Worker 版本 `ba911d3c-1185-4133-89c8-82b3f11e4b8e`，4 个 URL 已提交 IndexNow；详情见 SOURCES.md 的 Q02 记录。主搜索说法：Stirling PDF 本地安装、PDF 合并拆分压缩免费工具。
   - 切口：官方下载安装入口与示例文件处理；区分本地处理、在线服务和当前版本的功能收费情况，不采用第三方修改版。
@@ -187,5 +187,7 @@
 | 2026-12-18 | Q31：Lucide 免费 SVG 图标、颜色继承与无障碍按钮（中英双语 + 离线示例包） | https://www.oiov.dev/blog/free-svg-icons-lucide | `76a8567` | 已上线，10:05（北京时间）验证；Worker `e3d5eeb4-e3a5-4c23-b783-d81fa90fb546`，5 个 URL 已提交 IndexNow；Q19 容器环境不可用，候补补位 |
 
 | 2026-12-18 | P04：Iconce 图标生成器、材质版本与透明图片 / favicon 导出（中英双语） | https://www.oiov.dev/blog/iconce-icon-generator | `342244f` | 已上线，10:51（北京时间）验证；Worker `be6bb453-097c-4655-a16d-afda9f821900`，9 个 URL 已提交 IndexNow；用户指定加发 |
+
+| 2026-12-19 | Q01：Obsidian 免费同步选择、Git 冲突与恢复（中英双语 + 测试笔记库） | https://www.oiov.dev/blog/obsidian-free-sync | `f391199` | 已上线，11:49（北京时间）验证；Worker `5a3b5b59-24bb-4b79-b28e-08c8ec404548`，4 个 URL 已提交 IndexNow |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。

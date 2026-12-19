@@ -15,7 +15,7 @@
 
 | 主题 | 社区原帖 | 当前证据与采用方式 |
 | --- | --- | --- |
-| Q01 Obsidian 同步 | [LINUX DO：iCloud 同步方案](https://linux.do/t/topic/240480)；[a-Shell + Git 同步](https://linux.do/t/topic/820244) | 前者读过正文，后者为搜索线索。iCloud 跨平台行为、插件和官方建议重新验证。 |
+| Q01 Obsidian 同步 | [LINUX DO：iCloud 同步方案](https://linux.do/t/topic/240480)；[a-Shell + Git 同步](https://linux.do/t/topic/820244) | 2026-12-19 重新读取前者首帖与前 19 条回复（帖子编号 1–20）；采用设备组合、同步失败和独立备份问题，能力以当前官方与项目文档为准。a-Shell 帖仍为搜索线索，未采用其步骤。发布与桌面实测见 Q01 记录。 |
 | Q02 PDF 工具箱 | [吾爱：Stirling-PDF 分享](https://www.52pojie.cn/thread-2134780-1-1.html)；[纸序 PDF](https://www.52pojie.cn/thread-2131857-1-1.html) | Stirling 帖读过正文和部分回复，纸序为搜索线索。只采用官方原版/开源工具；桌面、在线、自托管的收费边界待核对。 |
 | Q03 文件互传 | [V2EX：LocalSend 多端互传](https://www.v2ex.com/t/912230)；[LocalSend CLI 容器](https://www.v2ex.com/t/1233929) | 2026-12-14 已读多端互传帖首帖与全部 8 条回复，采用安装入口、网络发现和网页版兼容性问题；官方依据及 CLI 实测见 Q03 发布记录。CLI 容器帖尚未读取。 |
 | Q04 字体 | [吾爱：设计师自制字体管理工具](https://www.52pojie.cn/thread-2132488-1-1.html)；[免费商用字体提问](https://www.52pojie.cn/thread-1025871-1-1.html) | 前者读过正文，后者为搜索线索。保留预览/管理需求；软件未审查，字体授权不能以帖主说法代替原始许可。 |
@@ -482,3 +482,22 @@ site:sspai.com/post 产品名 入门 / 工作流
 - 正式验证：北京时间 10:51 已确认中文页面标题使用“项目”、canonical 与中英 hreflang 正确、正文包含实际导出结果；英文页面与三张 WebP 资源在正式站浏览器 fetch 中全部返回 HTTP 200，解码尺寸正确，项目页含正式 `iconce.com` 地址。Python urllib 请求被站点防护返回 403，改用浏览器会话完成验证。9 个新增或变更 URL（两篇新文、两篇回链文、四个分类页、项目页）已由 OpenSEO 成功提交 IndexNow。
 - 复查：T+14（2027-01-01）检查中英页面收录与 canonical；T+28（2027-01-15）检查品牌词、图标制作与导出相关查询的展示和点击。本文没有为这些复查创建调度任务。
 
+
+
+### Q01｜Obsidian 免费同步怎么选，先看你用哪几台设备
+
+- 核对日期：2026-12-19（Asia/Shanghai）。当日此前没有新文，按 `SELECTION.md` 的免费替代槽位选择 Q01，站内没有 Obsidian 同步专文。读者是想在已有电脑和手机之间继续写笔记、希望少一笔同步订阅的人；提供设备选择表、官方支持条件和一套能练冲突与恢复的桌面流程，与工具汇总建立回链。没有将“安装同一个网盘客户端”直接等同于 iOS 笔记库同步可用。
+- 主搜索说法：Obsidian 免费同步、Obsidian Windows iPhone 同步；英文 `obsidian sync free`。复用 OpenSEO 项目 `6aa9e1dd-51aa-4bcf-a1f5-533f16f0a8c7`，GSC / GA4 机会范围 2026-11-19 至 2026-12-16，主要是 LocalSend、Workers、Apple ID 和 GitHub 学生包等存量主题；GSC query contains `obsidian` 返回 0 行，建议词没有该主题。增量指标采用美国 2840、英文，`obsidian sync free` 月搜索量估计 390、KD 13、navigational；中文和 Windows/iPhone 长尾未返回指标。这是工具对美国英文市场的估计，中文搜索量未取得，不作本站流量预测。
+- 搜索结果：一次 Google 桌面 SERP 查询 `obsidian sync free windows iphone`，工具结果出现 AI Overview、论坛、第三方教程和 App Store 页面。各条主要只在一次读取中出现，没有据此断言稳定排名。文章增加当前设备边界、免费与 PRO 区分，以及可复现的冲突与恢复结果。
+- 社区线索：通过 ego-browser 打开 [LINUX DO 原帖](https://linux.do/t/topic/240480)，再读取公开 JSON 返回的帖子编号 1–20，覆盖首帖和前 19 条回复。原帖推荐 Windows iCloud；回复包含苹果设备适用、云盘容量、个人丢失笔记报告和 Git 推送失败。将这些作为问题线索，没有把个人报告推成故障率或把原帖方案视作当前官方建议。[a-Shell + Git 线索](https://linux.do/t/topic/820244)未继续取原文，未采用其命令和移动端结论。
+- 一手依据：[Obsidian 同步指南](https://obsidian.md/help/sync-notes)核对苹果 iCloud 目录、Windows 文件重复/损坏提示、macOS 15 Keep Downloaded、Git 手动交接与移动端支持；[价格页](https://obsidian.md/pricing)确认应用免费、Sync 另行订阅，正文未报容易变化的价格数字；[备份指南](https://obsidian.md/help/backup)核对同步传播删除和独立备份；[Syncthing FAQ](https://docs.syncthing.net/users/faq.html#what-is-syncthing)确认同时在线传输及不提供云端存储；[Git pull](https://git-scm.com/docs/git-pull)对照 `--ff-only` 和 `--no-rebase`。
+- 插件边界：实读 [Remotely Save README](https://github.com/remotely-save/remotely-save) 与 [OneDrive 说明](https://github.com/remotely-save/remotely-save/blob/master/docs/remote_services/onedrive/README.md)，区分个人 OneDrive App Folder 免费、根目录 PRO、Business 不在文档支持范围、默认同名库、基础冲突保留策略与 PRO 智能合并、打开 Obsidian 才能自动同步。项目目前自称 source available，正文没有把它称为免费开源软件。未在 iPhone、Windows 或真实云盘账号上执行同步。GitHub 未认证 release / commit API 返回 403，因此没有声称最新发布版本，也未报未确认的版本号。
+- 实测环境与输入：macOS，Git 2.50.1（Apple Git-155），仓库外临时目录中创建一个 bare remote 与 laptop / desktop 两个独立克隆；只使用假笔记与本地文件，不创建远端账号或修改用户真实笔记库。初始跟踪 `.gitignore`、`Home.md`、`今日计划.md`、`附件/说明.txt` 共 4 个文件，克隆后 SHA-256 全部一致；测试 `.obsidian/app.json`、`.trash` 与 `.DS_Store` 按忽略规则未跟踪。
+- 冲突与恢复：两端独立提交同一行的“做桌面版”和“做移动版”，一端先推送，另一端 `git pull --no-rebase origin main` 返回 1 并产生冲突标记；手动合成一行、提交推送，另一端 fast-forward 后内容一致。再删除一篇笔记并推送，另一端拉取后文件确实消失；从仍含文件的初始提交用 `git show` 输出到新文件，SHA-256 与初始笔记相同。正文交代本机双目录范围，未声称跨设备速度、iCloud、移动插件和 Windows 操作已实测。
+- 下载：公开 ZIP 只包含四个初始文件，不含 `.git`、`.obsidian`、账号或测试日志。先用初始提交逐文件核对，再通过浏览器实际点击下载，解包检查通过，下载与本地逐字节一致。ZIP 784 bytes，SHA-256 `21afb3e9fa54116fe327a56cf7942953b27c46414970fe8001aff1766b0c8230`；中文文件名和附件目录保留。
+- 配图：沿用本站脚本、Nbility `gpt-image-2-5-sunburst` 和 API quality high，一次提交成功；奶油底、粗线条、笔记本与三台设备的双向箭头示意。WebP 编码质量 82，1536×1024，72,514 bytes，SHA-256 `0a610a736981d123be8b34a233f20d0e9cc1cc60cdf39cc17a01811f6bb0a9e7`；已解码、查看原图，并检查正式页面 16:9 裁切。私有任务状态与实验日志均留在仓库外。
+- 内容与验证：中文 `/blog/obsidian-free-sync`、英文 `/en/blog/obsidian-free-sync`，两条补充 FAQ；`share-tools` 添加自然回链。`pnpm check` 通过（47 篇中文、20 篇英文，Biome、83 locale keys、11 项单元测试、TypeScript），`pnpm build` 与部署内生产构建通过。文章演示的冲突标记在 fenced code 中缩进展示，`git diff --cached --check` 通过。保留既有 chunk 体积与 CSS sourcemap 提示，未修改应用代码。ego-browser 检查桌面和 390×844 手机预览；将挤断工具名的三列表格改为两列，页面宽 390px，无整页横向溢出，长命令在代码块内部滚动。目录锚点和双语互链正常。
+- CI：[GitHub hosted CI #50438558269](https://github.com/oiov/dev/actions/runs/50438558269) 成功，check / build / e2e 全部通过，11 项单元测试、13 项 e2e 通过，1 项桌面下不适用的手机导航用例按条件跳过。工作流为 `ubuntu-24.04`，未启动本地 runner。
+- 上线验证：2026-12-19 11:49（Asia/Shanghai），浏览器实际打开 [中文正式文章](https://www.oiov.dev/blog/obsidian-free-sync) 与 [英文正式文章](https://www.oiov.dev/en/blog/obsidian-free-sync)，两页 fetch 均 HTTP 200；标题、正文、canonical、中英 hreflang 及 BlogPosting / FAQPage / BreadcrumbList 已检查。中英文列表、工具汇总回链、tools 分类、sitemap、双语 RSS 与 llms.txt 均 HTTP 200 且含新文。正式封面返回 image/webp，示例包返回 application/zip，两者均 HTTP 200，下载后尺寸/解包检查正常，SHA-256 与本地一致。
+- 发布：内容提交 `f391199c26adef838bb0d4e72254295ed0c21439` 已推送 `origin/main`，`pnpm run deploy` 部署 Worker `oiov-blog`，版本 `5a3b5b59-24bb-4b79-b28e-08c8ec404548`，仅部署一次。origin 推送经 GitHub 仓库迁移重定向到 `oiov/dev` 正常完成，未修改 remote。上线记录另作文档提交推送，无需再次部署；原有写作技能改动保留在工作区。
+- IndexNow：新中英文文章、工具汇总更新与 tools 分类共 4 个 URL 返回 `submitted`；正式根路径 key 文件 HTTP 200，内容匹配。提交不代表 Google 已收录。T+14（2027-01-02）抽查索引与 canonical，T+28（2027-01-16）复盘 GSC 展示、CTR 与排名，未创建额外定时任务。
