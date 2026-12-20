@@ -1,6 +1,6 @@
 ---
 name: oiov-blog-content
-description: 为 Oiov 的 blog-mkfast 个人博客选题、查证、撰写和更新中文文章，结合开发者折腾与开源项目分享的口吻处理 SEO、内链、Markdown 元信息，并复用 Nbility API 生成配图。用于本站博客写作与维护。
+description: 为 Oiov 的 blog-mkfast 个人博客选题、查证、写作、更新与去 AI 味润色，保留开发者分享的语气、事实和判断强度，处理 SEO、内链、元信息与配图。用于本站博客内容维护。
 ---
 
 # Oiov 博客内容
@@ -22,7 +22,7 @@ description: 为 Oiov 的 blog-mkfast 个人博客选题、查证、撰写和更
 
 ## Oiov 的口吻
 
-写作前读 [writing.md](references/writing.md)，新写和润色都适用。
+写作和润色前读 [writing.md](references/writing.md)。新文从这次值得分享的具体发现写起；新文、旧文更新和润色交付前都按 [less-ai-tone.md](references/less-ai-tone.md) 审读：先找出读者会卡住或重复读到的地方，再局部改写，对照原稿复核。没有具体问题就保留原文。
 
 先读两三篇相关旧文，再读 `like-do.md`、`wrdo-overview.md`、`vmail-analytical-problem.md` 中的一篇体会口吻：直接说做了什么、为什么有意思、哪里省事，接着给入口或办法。允许短文、观察记录和自然的玩笑。旧文中的日期、价格、成绩与功能描述另行查证。
 
@@ -42,11 +42,11 @@ description: 为 Oiov 的 blog-mkfast 个人博客选题、查证、撰写和更
 
 **找选题**：读 [seo-research.md](references/seo-research.md)，优先结合 OpenSEO（项目 `oiov.dev`）的 Search Console 展示/排名数据与关键词搜索需求，再结合已有文章、真实问题和近期变化给候选及理由；重点向自有开源产品（WR.DO、Vmail、Nbility）、Cloudflare/自托管排错、高意图开发者工作流倾斜。用户只要选题时，交付选题；要求写文章时，选定切口后继续完成正文。
 
-**写新文**：查重、确定读者问题与新增价值，查一手资料，再写正文和元信息。标题前置主搜索词并明确具体收益；description 控制在 60–85 个中文字符；开头 40–60 字先给可直接引用的结论（兼顾 GEO/AI 检索）；正文按 `##`/`###` 组织以生成文章目录，排错/教程类文章在 frontmatter 提供结构化 `faq` 生成页面问答区块与 `FAQPage` JSON-LD；完成双向内链（指向 2–4 篇相关文/专题页，并在至少 1 篇已有相关文中补回链）。文章内容稳定后按 [images.md](references/images.md) 准备 WebP 封面或解释图（控制 LCP 体积），最后按 [publishing.md](references/publishing.md) 验证、提交、推送 main、用 Wrangler 部署、检查正式地址并通过 OpenSEO 提交 IndexNow。
+**写新文**：查重、确定读者问题与新增价值，查一手资料，再写正文和元信息。标题自然包含主搜索词并明确具体收益；description 控制在 60–85 个中文字符；开头一两句给具体发现或结论及必要前提，技术搜索型文章可参考前 40–60 字直答，不截掉限定条件来凑字数。长文按话题使用 `##`/`###`；有正文尚未解决的真实追问时在 frontmatter 提供 `faq`，生成页面问答与 `FAQPage` JSON-LD。内链按 [seo-research.md](references/seo-research.md) 处理。成稿审读通过后，按 [images.md](references/images.md) 准备 WebP 封面或解释图（控制 LCP 体积），最后按 [publishing.md](references/publishing.md) 验证、提交、推送 main、用 Wrangler 部署、检查正式地址并通过 OpenSEO 提交 IndexNow。
 
-**更新旧文**：保留 slug、原发布时间、既有素材与迁移字段，更新变化的事实、配置和相关段落，补齐结构化 `faq` 与内链，填写 `updatedAt`（页面会自动展示“更新于”并同步 `dateModified`）。优先翻新 OpenSEO/GA4 中有自然流量或排名在 5–20 位的高潜旧文；仅缺新版本的一段说明时，直接补旧文。
+**更新旧文**：保留 slug、原发布时间、既有素材与迁移字段，更新变化的事实、配置和相关段落，按需要补充真实 FAQ 与内链，填写 `updatedAt`（页面会自动展示“更新于”并同步 `dateModified`）。优先翻新 OpenSEO/GA4 中有自然流量或排名在 5–20 位的高潜旧文；仅缺新版本的一段说明时，直接补旧文。审读本次改动和相邻段落，避免顺手重写整篇。
 
-**润色、去叠甲**：按 writing 参考中的判断方法逐段修改。交付成稿；用户要说明时，再给少量有代表性的改写理由。
+**润色、去叠甲、去 AI 味**：直接交付改稿；用户要说明时附有代表性的前后对照。只要求检测、建议或先看方案时，列出原句位置、阅读问题与具体改法就停下，不改文件、不发布。不把禁用词数量或检测分数当作验收标准。
 
 ## 配图沿用现有服务
 
