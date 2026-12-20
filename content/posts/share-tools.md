@@ -4,7 +4,7 @@
   "slug": "share-tools",
   "description": "分享几个日常顺手的在线与开源效率工具，包含 Keep Video 视频字幕下载、AttachReady 图片与 PDF 附件预检压缩等。",
   "publishedAt": "2026-10-17T12:15:38.032Z",
-  "updatedAt": "2026-12-19T03:18:00.000Z",
+  "updatedAt": "2026-12-20T08:09:20.000Z",
   "categories": ["工具分享"],
   "cover": "/media/378c9dc1f94a5a24a9df.webp",
   "sanityId": "cc8c69b4-f945-4ab3-a7d9-177245468c57"
@@ -55,3 +55,7 @@ CCMAX 是面向 Claude 和 Claude Code 用户的独立英文资料站，提供 P
 ### Obsidian 笔记同步
 
 笔记要在几台设备之间接着写，可以先按系统组合选同步方式。[Obsidian 免费同步方案](/blog/obsidian-free-sync)对照了 iCloud、Git 和 Remotely Save 的适用条件，附一个测试笔记库，也跑了一次桌面 Git 冲突合并与误删恢复。
+
+### IT-Tools 开发者工具箱
+
+写配置、查日志时常用的格式转换，可以集中放到自己的电脑上。[IT-Tools 本地部署指南](/blog/it-tools-local-toolbox)跑通了 JSON 与 YAML 转换、网址编码和时间戳转换，也检查了断网刷新和静态服务器的路由回退，直接跟着构建即可得到一个本地工具箱。
