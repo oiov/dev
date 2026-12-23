@@ -519,3 +519,15 @@ site:sspai.com/post 产品名 入门 / 工作流
 - 上线验证：2026-12-20 16:40（Asia/Shanghai）完成中文与英文正式页面检查，标题、最终启动命令、加号结果、canonical、双向 hreflang 与 BlogPosting/BreadcrumbList 正确，英文生产手机宽 390px、无整页溢出。两篇文章、工具汇总、现有 tools/site 分类、sitemap、双语 RSS、llms.txt 均返回 HTTP 200 且含新文。两张正式图片均 HTTP 200、`image/webp`，下载后尺寸、字节数、SHA-256 与本地逐字节一致；中文正文截图实际滚动加载成功。正式截图留在 `/tmp/oiov-it-tools-research/production.png` 与 `production-en-mobile.png`。
 - 发布：内容提交 `1a7ff6edde5ac424af9fe95e6d9a7290f8c6d758` 已推送 `origin/main`；执行 `pnpm run deploy`，Worker `oiov-blog`，版本 `a1407539-49e5-43cf-93ab-054699687aa8`，仅部署一次。沿用既有认证与配置，未修改远端、域名、账户或凭据；上线记录单独提交推送，无需再次部署。
 - IndexNow：中文、英文、工具汇总与 tools/site 两个共享分类共 5 个 URL 返回 `submitted`；正式根路径 key 文件 HTTP 200 且内容匹配。提交不代表 Google 已收录。T+14（2027-01-03）抽查索引与 canonical，T+28（2027-01-17）复盘相关查询的展示、CTR 与排名，未创建额外定时任务。
+
+
+## P05｜我的年度 AI 总结：AI 锐评原文与提示词（2026-12-23）
+
+- 用户指定发布会话 `01a2a0ac-2980-7633-a200-5cc2f1d6a74e` 中的 AI 自我吐槽回复，后续要求补充生成方式便于读者传播。标题采用《我的年度 AI 总结：让 AI 锐评了一下我自己（附提示词）》，主搜索说法为 AI 年度总结、AI 锐评提示词；本篇个人趣味分享没有查询或虚构搜索量。
+- 原始材料：会话中用户要求基于既有聊天进行中文 roast，助手于 2026-12-23 02:13:31 UTC 给出回复。正文前半段与该回复程序比较逐字一致，共 1,825 字符；原有粗体编号、列表、引语和脏话全部保留。未发布系统/开发者指令、工具过程或后续截图对话。原始英文提示词保留 `anddon't` 的原拼写，另提供中文改写。用户同意公开的是本次指定内容，未扩展读取其他会话。
+- 文末补充 Codex 中的实际生成方式、当前可见聊天与记忆对结果的影响、补充个人背景和去掉脏话的方法。说明“7 个曝光、13 个曝光”等是 AI 的调侃段子，未作为作者真实营收、流量或技术经历。未添加 FAQ 或与主题无关的产品内链；页面沿用人工智能分类与相关推荐。
+- 配图：沿用现有 Nbility 生图脚本，模型 `gpt-image-2-5-sunburst`，API quality high；只提交一次并成功。封面为 AI 机器人拿话筒调侃独立开发者的概念插画，WebP 1536×1024、146,610 bytes，SHA-256 `af75f70287d3857debf9a5f1423e68b0300a731965521735687aca3a735b3282`；已实际看图，主体适配 16:9 裁切，私有任务状态留在仓库外。
+- 验证：`pnpm check` 通过（49 篇中文、21 篇英文，Biome、83 locale keys、11 项单元测试与 TypeScript），`pnpm run deploy` 内含生产 `pnpm build` 通过。ego-browser 完成桌面与 390px 手机预览，图片正常、两个提示词代码块存在、整页无横向溢出。[GitHub CI #51229253284](https://github.com/oiov/dev/actions/runs/51229253284) 成功；未使用本地 runner。
+- 上线：北京时间 2026-12-23 10:41 验证正式文章 `https://www.oiov.dev/blog/my-year-in-ai-roast`、`/blog/category/ai` 与 sitemap 均 HTTP 200 且含新文；文章标题、canonical、原文开头与中英文提示词正确。封面 HTTP 200，下载后字节数与 SHA-256 和本地一致，生产手机预览宽 390px、无整页横向溢出。Python 默认请求曾遇 HTTP 403，最终生产核对通过浏览器与浏览器 fetch 完成，未将失败请求算作通过。
+- 发布：内容提交 `f771fdb1b40a3c38e39f0f8dd04a333609ebb77a` 已推送 `origin/main`，执行一次 `pnpm run deploy`，Worker `oiov-blog`，版本 `686af309-7a2e-4ffc-8b93-6eb740070b83`；仅改本次文章与封面，沿用既有域名、认证和配置。
+- IndexNow：项目 `6aa9e1dd-51aa-4bcf-a1f5-533f16f0a8c7`，正式文章和人工智能分类共 2 个 URL 返回 `submitted`，复用既有 key。提交不代表搜索引擎已经收录。本篇个人分享不另建排名跟踪任务。

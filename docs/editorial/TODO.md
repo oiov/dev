@@ -151,6 +151,8 @@
 
 - [x] **P04｜Iconce 图标生成器介绍与使用**：已上线；2026-12-18 用户指定加发，完成中英双语《做了个图标生成器 Iconce，给项目配一套有质感的图标》。按用户要求以效果和操作为主，不展开套餐与价格，标题及正文不限定项目规模。实测 Cinder Rocket 原创素材带入工作室、Gold 材质新版本、512 × 512 透明 PNG 和含 11 个文件的 Web 图标包；同步更新项目页正式域名，补充 Lucide 双语文章回链。`pnpm check`、生产构建、桌面/390px 手机预览与 GitHub hosted CI（check/build/e2e）通过。[正式文章](https://www.oiov.dev/blog/iconce-icon-generator)、英文版及三张图片于北京时间 10:51 验证，内容提交 `342244f`，Worker `be6bb453-097c-4655-a16d-afda9f821900`，9 个 URL 已提交 IndexNow。主搜索说法：Iconce 图标生成器、在线 3D 图标制作、favicon 图标导出；来源与实测范围见 SOURCES.md 的 P04 记录。
 
+- [x] **P05｜我的年度 AI 总结：AI 锐评原文与提示词**：已上线；2026-12-23 用户指定发布会话中的自我吐槽，完整保留 1,825 字原回复，文末补充原始英文提示词、中文改写与复现说明。完成概念封面、桌面/390px 手机预览、`pnpm check`、部署内 `pnpm build` 与 [GitHub CI](https://github.com/oiov/dev/actions/runs/51229253284)。[正式文章](https://www.oiov.dev/blog/my-year-in-ai-roast)、人工智能分类与封面于北京时间 10:41 验证，内容提交 `f771fdb`，Worker `686af309-7a2e-4ffc-8b93-6eb740070b83`，2 个 URL 已提交 IndexNow。主搜索说法：AI 年度总结、AI 锐评提示词；原文来源与验证见 SOURCES.md 的 P05 记录。
+
 ## 每次日更的执行 TODO
 
 1. 读仓库 `AGENTS.md`、`git status --short`、本站 `oiov-blog-content` 技能、本清单和来源表。确认日期，检查当天是否已有文章上线，避免重复发布。
@@ -193,3 +195,5 @@
 | 2026-12-20 | Q28：IT-Tools 本地构建、格式转换与离线刷新（中英双语 + share-tools 回链） | https://www.oiov.dev/blog/it-tools-local-toolbox | `1a7ff6e` | 已上线，16:40（北京时间）验证；Worker `a1407539-49e5-43cf-93ab-054699687aa8`，5 个 URL 已提交 IndexNow；Q20 已发布，技术题补位 |
 
 后续每次发布追加一行。文档排期本身不触发每日执行；接入可用的调度器后，任务入口是本文件与本站写作技能，不需要再复制一份选题池。
+
+| 2026-12-23 | P05：我的年度 AI 总结，AI 锐评原文与复用提示词 | https://www.oiov.dev/blog/my-year-in-ai-roast | `f771fdb` | 已上线，10:41（北京时间）验证；Worker `686af309-7a2e-4ffc-8b93-6eb740070b83`，2 个 URL 已提交 IndexNow；用户指定发布 |
